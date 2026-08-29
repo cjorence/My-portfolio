@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carl Joseph Orence | Full Stack Developer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        corporate: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            900: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-corporate-50 text-slate-800 font-sans antialiased selection:bg-corporate-600 selection:text-white">
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold text-corporate-900 tracking-tight">
+                Carl Joseph<span class="text-corporate-600">.dev</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-corporate-600 transition">About</a>
+                <a href="#skills" class="hover:text-corporate-600 transition">Skills</a>
+                <a href="#projects" class="hover:text-corporate-600 transition">Projects</a>
+                <a href="#contact" class="px-4 py-2 bg-corporate-900 text-white rounded-lg hover:bg-corporate-700 transition">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto px-6 py-20 md:py-32 flex flex-col items-start justify-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-corporate-100 text-corporate-700 text-sm font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-corporate-600 animate-pulse"></span>
+            Based in Davao City, Philippines • Open to Opportunities
+        </div>
+        <h1 class="text-4xl md:text-6xl font-extrabold text-corporate-900 tracking-tight mb-6">
+            Hi, I'm Carl Joseph Orence. <br>
+            <span class="text-corporate-600">Full Stack Developer</span> & Builder.
+        </h1>
+        <p class="text-lg md:text-xl text-slate-600 max-w-2xl mb-8 leading-relaxed">
+            An ambitious student developer who bridges rigorous architectural principles with clean code. When I'm not architecting web applications, you'll find me lifting weights to maintain focus and discipline.
+        </p>
+        <div class="flex flex-wrap gap-4">
+            <a href="#projects" class="px-6 py-3 bg-corporate-600 text-white font-medium rounded-lg shadow-sm hover:bg-corporate-700 transition">
+                Explore My Work
+            </a>
+            <a href="https://github.com/cjorence" target="_blank" class="px-6 py-3 bg-white border border-slate-300 text-slate-700 font-medium rounded-lg hover:bg-slate-50 transition flex items-center gap-2">
+                <i class="fab fa-github"></i> GitHub Profile
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-white border-y border-slate-200 py-20">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold text-corporate-900 mb-6">Driven by logic, refined by discipline.</h2>
+                <p class="text-slate-600 mb-4 leading-relaxed">
+                    I am a full-stack developer based in Davao City with a strong affinity for clean architecture and production-grade patterns. I enjoy taking on complex logic challenges and transforming them into smooth, scalable, and user-centric software solutions.
+                </p>
+                <p class="text-slate-600 mb-6 leading-relaxed">
+                    Outside of programming, fitness and working out are core parts of my routine—instilling the consistency, resilience, and adaptability I bring into my technical work environments.
+                </p>
+                <div class="grid grid-cols-2 gap-4 pt-4 border-t border-slate-100">
+                    <div>
+                        <span class="block text-2xl font-bold text-corporate-900">Adaptability</span>
+                        <span class="text-sm text-slate-500">Quick to learn new tech stacks</span>
+                    </div>
+                    <div>
+                        <span class="block text-2xl font-bold text-corporate-900">Problem Solver</span>
+                        <span class="text-sm text-slate-500">SOLID & Clean Architecture focus</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-corporate-100 p-8 rounded-2xl border border-slate-200">
+                <h3 class="text-xl font-bold text-corporate-900 mb-4"><i class="fas fa-user-graduate text-corporate-600 mr-2"></i> Professional Profile</h3>
+                <ul class="space-y-3 text-slate-700">
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-location-dot text-corporate-600"></i> Davao City, Philippines
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-envelope text-corporate-600"></i> umbay84@gmail.com
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fas fa-laptop-code text-corporate-600"></i> Full Stack Development
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="max-w-6xl mx-auto px-6 py-20">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold text-corporate-900 mb-4">Core Competencies & Stack</h2>
+            <p class="text-slate-600">Tools, frameworks, and methodologies I leverage to bring codebases to life.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Languages & Frameworks -->
+            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                <div class="w-10 h-10 rounded-lg bg-corporate-100 flex items-center justify-center text-corporate-600 mb-4 text-lg">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3 class="font-bold text-corporate-900 text-lg mb-3">Languages & Frameworks</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">JavaScript</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">React</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Nuxt.js</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">PHP</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Laravel</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Tailwind CSS</span>
+                </div>
+            </div>
+
+            <!-- Databases & Tools -->
+            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                <div class="w-10 h-10 rounded-lg bg-corporate-100 flex items-center justify-center text-corporate-600 mb-4 text-lg">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3 class="font-bold text-corporate-900 text-lg mb-3">Databases & Tools</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">PostgreSQL</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">MySQL</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Git</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Figma</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Lucidchart</span>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                <div class="w-10 h-10 rounded-lg bg-corporate-100 flex items-center justify-center text-corporate-600 mb-4 text-lg">
+                    <i class="fas fa-users-gear"></i>
+                </div>
+                <h3 class="font-bold text-corporate-900 text-lg mb-3">Soft Skills</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Problem Solving</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Passionate</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Hardworking</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Fast Adaptability</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="bg-white border-y border-slate-200 py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-corporate-900 mb-2">Featured Projects</h2>
+                    <p class="text-slate-600">Production-grade architecture emphasizing scalability and maintainability.</p>
+                </div>
+                <a href="https://github.com/cjorence" target="_blank" class="mt-4 md:mt-0 text-corporate-600 font-semibold hover:underline flex items-center gap-1">
+                    View more on GitHub <i class="fas fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+
+            <!-- Project Card 1: FinalHealth -->
+            <div class="bg-corporate-50 border border-slate-200 rounded-2xl overflow-hidden grid lg:grid-cols-12 gap-8 items-center p-6 md:p-8">
+               <div class="lg:col-span-5 bg-slate-900 rounded-xl h-64 flex flex-col items-center justify-center text-slate-500 border border-slate-200 relative overflow-hidden group p-4">
+                    <img src="FInalhealthlogo.png" alt="FinalHealth Logo" class="w-full h-full object-contain">
+                </div>
+                <div class="lg:col-span-7 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-semibold rounded-full">Full-Stack Application</span>
+                            <span class="text-xs text-slate-500">Production Architecture</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-corporate-900 mb-3">FinalHealth</h3>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            A comprehensive full-stack healthcare management platform engineered to streamline clinic operations. Built from the ground up using rigorous production architecture, strict adherence to SOLID principles, Clean Architecture, and feature-based organization.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-8">
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">React</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">Node.js</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">Express.js</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">PostgreSQL</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-slate-200">
+                        <a href="https://finalhealth.pro/" target="_blank" class="px-4 py-2.5 bg-corporate-900 text-white rounded-lg font-medium text-sm hover:bg-corporate-700 transition flex items-center gap-2">
+                            <i class="fas fa-external-link-alt text-xs"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/Carl4WebDev/finalHealth_frontend" target="_blank" class="px-4 py-2.5 bg-white border border-slate-300 text-slate-700 rounded-lg font-medium text-sm hover:bg-slate-100 transition flex items-center gap-2">
+                            <i class="fab fa-github"></i> Frontend Repo
+                        </a>
+                        <a href="https://github.com/Carl4WebDev/finalHealth_backend" target="_blank" class="px-4 py-2.5 bg-white border border-slate-300 text-slate-700 rounded-lg font-medium text-sm hover:bg-slate-100 transition flex items-center gap-2">
+                            <i class="fab fa-github"></i> Backend Repo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 2: Signia (Thesis - Ongoing) -->
+            <div class="bg-corporate-50 border border-slate-200 rounded-2xl overflow-hidden grid lg:grid-cols-12 gap-8 items-center p-6 md:p-8 mt-8">
+                <div class="lg:col-span-5 bg-[#2dd4bf] rounded-xl h-64 flex flex-col items-center justify-center text-slate-900 border border-slate-200 relative overflow-hidden group p-4">
+                    <img src="signia logo.png" alt="Signia Logo" class="w-full h-full object-contain">
+                </div>
+                <div class="lg:col-span-7 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 bg-amber-100 text-amber-800 text-xs font-semibold rounded-full">In Development / Thesis</span>
+                            <span class="text-xs text-slate-500">Full-Stack Application</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-corporate-900 mb-3">Signia</h3>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            An interactive web-based game and learning platform that teaches sign language through AI-driven recognition, combining education with gamification.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-8">
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">Laravel</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">PHP</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">Nuxt.js</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 pt-4 border-t border-slate-200">
+                        <span class="text-xs text-slate-500 italic"><i class="fas fa-clock mr-1"></i> Under active thesis development</span>
+                        <a href="https://github.com/Roseinashell/signia-frontend" target="_blank" class="ml-auto px-4 py-2 bg-white border border-slate-300 text-slate-700 rounded-lg font-medium text-sm hover:bg-slate-100 transition flex items-center gap-2">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact / Footer Section -->
+    <footer id="contact" class="bg-corporate-900 text-white py-16">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-4">Let's build something great together.</h2>
+                <p class="text-slate-400 mb-6 max-w-md">
+                    Whether you have an opportunity, a project proposal, or just want to connect, feel free to reach out directly via email.
+                </p>
+                <a href="mailto:umbay84@gmail.com" class="inline-flex items-center gap-3 text-lg font-semibold text-corporate-600 hover:text-sky-400 transition">
+                    <i class="fas fa-paper-plane"></i> umbay84@gmail.com
+                </a>
+            </div>
+            <div class="flex flex-col md:items-end justify-center">
+                <div class="flex gap-4 mb-6">
+                    <a href="https://github.com/cjorence" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-corporate-600 transition">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+                <p class="text-sm text-slate-500">
+                    © 2026 Carl Joseph Orence. Built with clean code & dedication.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
