@@ -132,6 +132,8 @@
                     <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Nuxt.js</span>
                     <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">PHP</span>
                     <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Laravel</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Python</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">FastAPI</span>
                     <span class="px-3 py-1 bg-slate-100 text-slate-700 rounded-md text-sm font-medium">Tailwind CSS</span>
                 </div>
             </div>
@@ -285,6 +287,61 @@
                         </a>
                         <a href="https://github.com/cjorence/signia-backend" target="_blank" class="px-4 py-2.5 bg-white border border-slate-300 text-slate-700 rounded-lg font-medium text-sm hover:bg-slate-100 transition flex items-center gap-2">
                             <i class="fab fa-github"></i> Backend Repo
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 3: Client Operations Hub -->
+            <div class="bg-corporate-50 border border-slate-200 rounded-2xl overflow-hidden grid lg:grid-cols-12 gap-8 items-center p-6 md:p-8 mt-8">
+                <div class="lg:col-span-5 bg-[#eef2ff] rounded-xl h-64 flex flex-col items-center justify-center text-slate-900 border border-slate-200 relative overflow-hidden group p-10">
+                    <a href="https://client-operations-hub.onrender.com/" target="_blank" class="w-full h-full flex items-center justify-center transition-transform duration-300 group-hover:scale-105" title="Visit Client Operations Hub (client-operations-hub.onrender.com)">
+                        <img src="client-ops-hub-logo.svg" alt="Client Operations Hub Logo" class="w-full h-full object-contain">
+                    </a>
+                </div>
+                <div class="lg:col-span-7 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-semibold rounded-full flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Live Deployment · AI Automation
+                            </span>
+                            <span class="text-xs text-slate-500 font-medium">Full-Stack &amp; AI Pipeline</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-corporate-900 mb-3 flex items-center gap-2 flex-wrap">
+                            Client Operations Hub
+                            <a href="https://client-operations-hub.onrender.com/" target="_blank" class="text-sm font-normal text-corporate-600 hover:text-corporate-700 inline-flex items-center gap-1" title="client-operations-hub.onrender.com">
+                                <span>client-operations-hub.onrender.com</span>
+                                <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+                            </a>
+                        </h3>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            A full-stack, cross-app AI lead triage and internal operations automation platform that ingests client inquiries from external webhooks (Tally.so, Typeform, Zapier, n8n), analyzes them into structured JSON using Google Gemini, escalates urgent leads via Discord/Slack webhooks, and dispatches outbound emails via Resend after human-in-the-loop approval.
+                        </p>
+                        <div class="mb-6 border-l-2 border-corporate-600 pl-4">
+                            <h4 class="font-semibold text-corporate-900 mb-2">What I built</h4>
+                            <ul class="list-disc pl-5 space-y-2 text-sm text-slate-600 leading-relaxed">
+                                <li><strong>Webhook &amp; AI Triage Pipeline:</strong> Built the FastAPI backend to ingest external webhook payloads, run schema-enforced Google Gemini triage (summary, urgency, estimated timeline, and drafted reply) with model failover and mock fallback mode.</li>
+                                <li><strong>Real-Time Operations Dashboard:</strong> Built the React + Tailwind CSS dashboard with Server-Sent Events (SSE) live sync, lead filtering, metrics tracking, and an approval drawer for reviewing and editing drafted replies.</li>
+                                <li><strong>Escalation &amp; Email Automation:</strong> Integrated Discord/Slack webhook alerts for high-urgency leads, automated Resend email dispatch upon approval, and persistent automation audit logging.</li>
+                                <li><strong>Database &amp; Cloud Deployment:</strong> Containerized the full-stack app with Docker and deployed it on Render backed by Neon PostgreSQL.</li>
+                            </ul>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-8">
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">React</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">FastAPI</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">Python</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">Google Gemini API</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">PostgreSQL</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">Tailwind CSS</span>
+                            <span class="px-2.5 py-1 bg-white border border-slate-200 text-slate-700 text-xs rounded-md font-medium">Docker</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-slate-200">
+                        <a href="https://client-operations-hub.onrender.com/" target="_blank" class="px-4 py-2.5 bg-corporate-900 text-white rounded-lg font-medium text-sm hover:bg-corporate-700 transition flex items-center gap-2">
+                            <i class="fas fa-external-link-alt text-xs"></i> Visit Live App
+                        </a>
+                        <a href="https://github.com/cjorence/Ai-automation" target="_blank" class="px-4 py-2.5 bg-white border border-slate-300 text-slate-700 rounded-lg font-medium text-sm hover:bg-slate-100 transition flex items-center gap-2">
+                            <i class="fab fa-github"></i> GitHub Repo
                         </a>
                     </div>
                 </div>
